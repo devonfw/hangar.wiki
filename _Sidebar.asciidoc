@@ -1,4 +1,4 @@
-= Docs by provider
+= Documentation by provider
 
 == Common
 
